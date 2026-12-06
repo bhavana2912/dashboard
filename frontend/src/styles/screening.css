@@ -1,0 +1,357 @@
+
+.screen-heading-actions {
+  display: flex;
+  gap: 12px;
+}
+
+.screen-heading-actions button {
+  width: 40px;
+  height: 40px;
+  border: 1px solid rgba(255,255,255,.3);
+  border-radius: 9px;
+  background: #28638d;
+  color: white;
+  font-size: 25px;
+  cursor: pointer;
+}
+
+.screen-list-body {
+  padding: 20px 22px 22px;
+  background: #fff;
+}
+
+.screen-table-tools {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding: 18px 22px;
+  margin-bottom: 14px;
+  border: 1px solid #e0e5eb;
+  border-radius: 12px;
+  background: #fbfcfd;
+}
+
+.screen-table-tools label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #596b80;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.screen-table-tools select,
+.screen-table-tools input {
+  height: 44px;
+  padding: 0 13px;
+  border: 1px solid #d1d6da;
+  border-radius: 9px;
+  background: white;
+  color: #344054;
+  font: inherit;
+}
+
+.screen-table-tools input {
+  width: 260px;
+}
+
+.screen-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.screen-table {
+  width: 100%;
+  min-width: 950px;
+  border-collapse: collapse;
+  color: #263746;
+  font-size: 13px;
+}
+
+.screen-table th {
+  padding: 16px 14px;
+  background: #e8f1f8;
+  color: #596b80;
+  text-align: left;
+  white-space: nowrap;
+  font-size: 12px;
+  border-bottom: 1px solid #dce5ed;
+}
+
+.screen-table td {
+  padding: 17px 14px;
+  border-bottom: 1px solid #e1e5e9;
+  white-space: nowrap;
+}
+
+.screen-id {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #14517e;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.screen-delete {
+  width: 32px;
+  height: 32px;
+  border: 0;
+  border-radius: 50%;
+  background: #fff4f2;
+  color: #a33b3b;
+  cursor: pointer;
+}
+
+.screen-empty {
+  padding: 30px !important;
+  text-align: center;
+  color: #7b8794;
+}
+
+.screen-table-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding: 17px 20px;
+  margin-top: 15px;
+  border: 1px solid #e0e5eb;
+  border-radius: 12px;
+  background: #fbfcfd;
+  color: #687789;
+  font-size: 13px;
+}
+
+.screen-table-footer div {
+  display: flex;
+  gap: 8px;
+}
+
+.screen-table-footer button {
+  min-width: 45px;
+  height: 38px;
+  padding: 0 12px;
+  border: 1px solid #e0e5eb;
+  border-radius: 8px;
+  background: white;
+  color: #687789;
+}
+
+.screen-table-footer button:disabled {
+  opacity: .5;
+}
+
+.screen-table-footer .screen-current-page {
+  background: #14517e;
+  color: white;
+  border-color: #14517e;
+}
+
+@media (max-width: 700px) {
+  .screen-list-body {
+    padding: 12px;
+  }
+
+  .screen-table-tools {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .screen-table-tools input {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .screen-table-footer {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+.screen-page {
+  width: 100%;
+  min-height: 100%;
+  padding: 26px;
+  box-sizing: border-box;
+  background: #e9f0f7;
+}
+
+.screen-card {
+  width: 100%;
+  background: #fff;
+  box-shadow: 0 5px 18px rgba(20, 48, 75, 0.08);
+}
+
+.screen-heading {
+  min-height: 67px;
+  padding: 0 22px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #10466f;
+  color: #fff;
+}
+
+.screen-heading h3 {
+  margin: 0;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.screen-heading button {
+  width: 39px;
+  height: 39px;
+  border: 1px solid rgba(255,255,255,.3);
+  border-radius: 9px;
+  background: #28638d;
+  color: white;
+  font-size: 23px;
+  cursor: pointer;
+}
+
+.screen-body {
+  padding: 18px 38px 22px;
+}
+
+.screen-field {
+  min-width: 0;
+  margin-bottom: 17px;
+}
+
+.screen-field label {
+  display: block;
+  margin-bottom: 11px;
+  color: #626b73;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: .4px;
+}
+
+.screen-field input,
+.screen-field select {
+  width: 100%;
+  height: 44px;
+  padding: 0 13px;
+  box-sizing: border-box;
+  border: 1px solid #d1d6da;
+  border-radius: 9px;
+  background: #fff;
+  color: #263746;
+  font-family: inherit;
+  font-size: 14px;
+  outline: none;
+}
+
+.screen-field input:focus,
+.screen-field select:focus {
+  border-color: #78a8d2;
+}
+
+.screen-field input[readonly],
+.screen-field select:disabled {
+  background: #f8fafc;
+  color: #687789;
+  opacity: 1;
+}
+
+.screen-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 17px;
+}
+
+.screen-system {
+  min-height: 32px;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 0 11px;
+  margin: 15px 0 12px;
+  border: 1px solid #b8d3e9;
+  border-radius: 9px;
+  background: #e2eff9;
+  color: #28638d;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.screen-tabs {
+  display: flex;
+  gap: 5px;
+  margin: 25px 26px 12px;
+  padding: 7px;
+  border-radius: 10px;
+  background: #edf3f8;
+}
+
+.screen-tabs button {
+  padding: 11px 17px;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: #586675;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.screen-tabs button.active {
+  background: #fff;
+  color: #10466f;
+  box-shadow: 0 2px 6px rgba(0,0,0,.08);
+}
+
+.screen-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0;
+  padding: 0 21px 22px;
+}
+
+.screen-actions button {
+  min-width: 90px;
+  height: 44px;
+  padding: 0 19px;
+  border-radius: 9px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.screen-close {
+  border: 1px solid #d2d6da;
+  background: #fff;
+  color: #344054;
+}
+
+.screen-save {
+  border: 1px solid #21865d;
+  background: #21865d;
+  color: #fff;
+}
+
+.screen-edit {
+  border: 1px solid #14517e;
+  background: #14517e;
+  color: #fff;
+}
+
+@media (max-width: 750px) {
+  .screen-page {
+    padding: 12px;
+  }
+
+  .screen-body {
+    padding: 16px;
+  }
+
+  .screen-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .screen-tabs {
+    margin: 15px 12px;
+  }
+}

@@ -1,4 +1,108 @@
 
+/* PANCHAYAT MASTER MODAL */
+
+.panchayat-modal {
+  width: 100%;
+  max-width: 966px;
+  background: #fff;
+  border-radius: 14px;
+  overflow: visible;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.18);
+  color: #172b43;
+  font-family: inherit;
+}
+
+.panchayat-modal .block-modal-header {
+  border-radius: 14px 14px 0 0;
+}
+
+.panchayat-modal-body {
+  padding: 22px 17px 17px;
+  min-height: 147px;
+}
+
+.panchayat-block-field {
+  margin-top: 3px;
+}
+
+.panchayat-select-wrap {
+  position: relative;
+}
+
+.panchayat-select-wrap input {
+  padding-right: 42px;
+}
+
+.panchayat-select-arrow {
+  position: absolute;
+  right: 14px;
+  top: 8px;
+  color: #c5cbd1;
+  font-size: 22px;
+  pointer-events: none;
+}
+
+.panchayat-options {
+  position: absolute;
+  z-index: 10001;
+  top: calc(100% + 2px);
+  left: 0;
+  right: 0;
+  max-height: 190px;
+  overflow-y: auto;
+  background: #fff;
+  border: 1px solid #cbd7e4;
+  border-radius: 7px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+.panchayat-options button {
+  display: block;
+  width: 100%;
+  padding: 10px 14px;
+  border: 0;
+  background: #fff;
+  color: #34465d;
+  text-align: left;
+  font-family: inherit;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.panchayat-options button:hover {
+  background: #e8f1f9;
+}
+
+.panchayat-no-options {
+  padding: 12px 14px;
+  color: #7b8794;
+  font-size: 13px;
+}
+
+.panchayat-save-btn {
+  min-width: 95px;
+  height: 44px;
+  padding: 0 19px;
+  border: 1px solid #16834f;
+  border-radius: 10px;
+  background: #16834f;
+  color: #fff;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.panchayat-save-btn:hover {
+  background: #116e42;
+}
+
+@media (max-width: 650px) {
+  .panchayat-modal-body {
+    padding: 18px 14px;
+  }
+}
+
 .block-modal-overlay {
   position: fixed;
   inset: 0;
@@ -183,4 +287,63 @@
   .block-modal-header strong {
     font-size: 16px;
   }
+}
+
+
+/* VILLAGE MASTER - reference screenshot layout */
+.village-modal {
+  width: 100%;
+  max-width: 966px;
+  background: #fff;
+  border-radius: 14px;
+  overflow: visible;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.18);
+  color: #172b43;
+  font-family: inherit;
+}
+.village-modal .block-modal-header {
+  border-radius: 14px 14px 0 0;
+}
+.village-modal-body {
+  padding: 18px 17px 17px;
+}
+.village-field {
+  margin-bottom: 5px;
+}
+.village-field .panchayat-select-wrap input {
+  padding-right: 42px;
+}
+.village-modal .block-system-info {
+  margin-top: 10px;
+}
+.village-modal .block-info-grid {
+  margin-top: 11px;
+}
+
+
+/* LIST MASTER - reference screenshot layout */
+.list-modal {
+  width: 100%;
+  max-width: 966px;
+  background: #fff;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.18);
+  color: #172b43;
+  font-family: inherit;
+}
+.list-modal .block-modal-header {
+  border-radius: 14px 14px 0 0;
+}
+.list-modal-body {
+  padding: 22px 17px 21px;
+}
+.list-field {
+  margin-bottom: 5px;
+}
+.list-modal .block-system-info {
+  margin-top: 9px;
+}
+.list-modal .block-info-grid {
+  margin-top: 11px;
 }
